@@ -12,4 +12,4 @@
 **Аккаунт будет всё время в сети?**  
 Нет, только на время микросессии.
 
-Остальные вопросы — в [общем FAQ](https://telegain-guides.github.io/faq/) и [полном руководстве](https://telegain-guides.github.io/modules/account-warmup/).
+Остальные вопросы — в [общем FAQ](https://teletraff-guides.github.io/faq/) и [полном руководстве](https://teletraff-guides.github.io/modules/account-warmup/).

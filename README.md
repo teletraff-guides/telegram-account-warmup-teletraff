@@ -1,8 +1,8 @@
-# Прогрев Telegram-аккаунтов в TeleGain
+# Прогрев Telegram-аккаунтов в TeleTraff
 
 Прогрев набирает аккаунту историю обычной активности до того, как его поставят на рабочую задачу. Вы выбираете длительность и аккаунты — панель сама раскладывает действия по микросессиям.
 
-**[Полное руководство →](https://telegain-guides.github.io/modules/account-warmup/)**  ·  **[Официальная страница модуля →](https://telegain.net/ru/modules/auto-warmup)**
+**[Полное руководство →](https://teletraff-guides.github.io/modules/account-warmup/)**  ·  **[Официальная страница модуля →](https://teletraff.com/ru/modules/auto-warmup)**
 
 ---
 
@@ -45,19 +45,19 @@
 
 ## Связанные модули
 
-- [Менеджер аккаунтов](https://github.com/telegain-guides/telegram-account-manager-telegain)
-- [Прокси-центр](https://github.com/telegain-guides/telegram-proxy-manager-telegain)
-- [Инвайтинг](https://github.com/telegain-guides/telegram-inviting-telegain)
-- [Нейрокомментинг](https://github.com/telegain-guides/telegram-neurocommenting-telegain)
+- [Менеджер аккаунтов](https://github.com/teletraff-guides/telegram-account-manager-teletraff)
+- [Прокси-центр](https://github.com/teletraff-guides/telegram-proxy-manager-teletraff)
+- [Инвайтинг](https://github.com/teletraff-guides/telegram-inviting-teletraff)
+- [Нейрокомментинг](https://github.com/teletraff-guides/telegram-neurocommenting-teletraff)
 
 ## Документация
 
-- [Полное руководство по модулю](https://telegain-guides.github.io/modules/account-warmup/)
-- [Каталог всех модулей](https://telegain-guides.github.io/modules/)
-- [Диагностика запусков](https://telegain-guides.github.io/troubleshooting/)
-- [Ответственное использование](https://telegain-guides.github.io/responsible-use/)
+- [Полное руководство по модулю](https://teletraff-guides.github.io/modules/account-warmup/)
+- [Каталог всех модулей](https://teletraff-guides.github.io/modules/)
+- [Диагностика запусков](https://teletraff-guides.github.io/troubleshooting/)
+- [Ответственное использование](https://teletraff-guides.github.io/responsible-use/)
 
 ---
 
-TeleGain — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
+TeleTraff (ТелеТрафф) — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
 и не является официальным продуктом мессенджера. Telegram — товарный знак своего правообладателя.
